@@ -1,0 +1,61 @@
+=== PROJECT BACKUP REPORT ===
+Created: Fri Oct 31 21:53:18 UTC 2025
+
+=== FILE STRUCTURE ===
+app/globals.css
+app/api/channels/route.ts
+app/api/metrika/route.ts
+app/page.tsx
+app/layout.tsx
+app/dashboard/components/MetricsChart.tsx
+app/dashboard/components/DashboardNav.tsx
+app/dashboard/components/ChannelsTable.tsx
+app/dashboard/components/BudgetWidget.tsx
+app/dashboard/creatives/page.tsx
+app/dashboard/analytics/page.tsx
+app/dashboard/email/page.tsx
+app/dashboard/affiliate/page.tsx
+app/dashboard/page.tsx
+app/dashboard/seo/page.tsx
+app/dashboard/layout.tsx
+app/dashboard/social/page.tsx
+app/dashboard/context/page.tsx
+
+=== PACKAGE.JSON ===
+{
+  "name": "my-landing",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "lucide-react": "^0.552.0",
+    "next": "16.0.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "recharts": "^3.3.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.0.1",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
+
+=== PM2 STATUS ===
+┌────┬───────────────┬─────────────┬─────────┬─────────┬──────────┬────────┬──────┬───────────┬──────────┬──────────┬──────────┬──────────┐
+│ id │ name          │ namespace   │ version │ mode    │ pid      │ uptime │ ↺    │ status    │ cpu      │ mem      │ user     │ watching │
+├────┼───────────────┼─────────────┼─────────┼─────────┼──────────┼────────┼──────┼───────────┼──────────┼──────────┼──────────┼──────────┤
+│ 0  │ my-landing    │ default     │ 0.39.0  │ fork    │ 258272   │ 34m    │ 7664 │ online    │ 0%       │ 56.0mb   │ root     │ disabled │
+└────┴───────────────┴─────────────┴─────────┴─────────┴──────────┴────────┴──────┴───────────┴──────────┴──────────┴──────────┴──────────┘
+
+=== BACKUP COMPLETE ===
